@@ -1,0 +1,3 @@
+:HL["/Smart-Ride-Showcase/stage-1/_next/static/chunks/0-_gw4eg7s3xf.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"O53GcmE9V2WMDbC4RFq7v","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
